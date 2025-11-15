@@ -1,0 +1,268 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+    background-color: white;
+}
+
+.encabezado {
+    background-color: grey;
+    padding: 20px;
+    margin: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+
+.menu {
+    display: flex;
+    justify-content: start;
+    width: 100%;
+    font-weight: bold;
+}
+
+.menu a {
+    margin: 5px;
+    padding: 15px;
+    text-decoration: none;
+    color: black;
+    border-radius: 15px;
+}
+.menu a:hover{
+    background-color: lightblue;
+}
+
+#toggle-mode {
+    border-radius: 15px;
+    cursor: pointer;
+
+    background-color: black;
+    color: white;
+    margin: 5px;
+    padding: 15px;
+    transition: background-color 0.3s;
+}
+
+#toggle-mode:hover {
+    background-color: rgb(53, 53, 53);
+}
+
+.ficha-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: white;
+    padding: 5px 100px;
+    margin: 20px auto;
+    max-width: 1200px;
+}
+
+.ficha-texto{
+    flex-basis: 60%;
+    padding-right: 40px;
+}
+
+.ficha-imagen {
+    flex-basis: 30%;
+    text-align: center;
+}
+
+.ficha-imagen img {
+    width:100%;
+    max-width: 300px;
+    height: auto;
+}
+/* contacto***************************************************/
+.seccion-contacto {
+    display: flex;
+    justify-content: center; /* Centra horizontalmente la tarjeta */
+    align-items: center;
+    padding: 50px 20px;
+    min-height: 50vh; /* Asegura que el contenedor tenga altura */
+    background-color: grey; /* Fondo oscuro detrás de la tarjeta */
+}
+
+.formulario-card {
+    /* Estilo de la tarjeta principal */
+    background-color: #4A4A4A; /* Gris de la tarjeta (similar a tu fondo de ficha) */
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5); /* Sombra sutil */
+    max-width: 450px; /* Ancho máximo para que no sea muy grande */
+    width: 90%;
+    text-align: center;
+    color: white;
+}
+
+.formulario-card h2 {
+    font-size: 2em;
+    margin-top: 0;
+    margin-bottom: 30px;
+    color: white;
+}
+
+
+/* ESTILOS DE FORMULARIO E INPUTS ***************************************************/
+
+#formulario-contacto {
+    display: flex;
+    flex-direction: column; /* Apila todos los elementos verticalmente */
+    gap: 10px; /* Espacio entre elementos */
+}
+
+/* Estilos de las etiquetas (label) */
+.formulario-card label {
+    text-align: left;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Estilos de los campos de texto e email (input) */
+.formulario-card input[type="text"],
+.formulario-card input[type="email"],
+.formulario-card textarea {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    box-sizing: border-box; /* Incluye el padding en el ancho */
+    margin-bottom: 5px;
+    font-size: 1em;
+}
+
+/* Estilo para el campo de mensaje */
+.formulario-card textarea {
+    resize: vertical; /* Permite redimensionar verticalmente */
+    min-height: 100px;
+}
+
+/* Estilos para el botón ENVIAR */
+.boton-enviar {
+    background-color: #333; /* Fondo oscuro */
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+.boton-enviar:hover {
+    background-color: #555;
+}
+
+/* Estilo para mensajes de error (preparación para JS) */
+.mensaje-error {
+    color: rgb(255, 100, 100);
+    font-size: 0.8em;
+    text-align: left;
+    height: 0.8em; /* Reserva espacio para evitar saltos bruscos */
+}
+
+.mensaje-error {
+    color: rgb(255, 100, 100); /* Un rojo suave */
+    font-size: 0.9em;
+    text-align: left;
+    height: 1.2em; /* Reserva espacio para el mensaje */
+}
+
+/* Estilo para resaltar el campo que tiene un error */
+.input-error {
+    border: 2px solid rgb(255, 100, 100) !important; 
+}
+
+/* MODO OSCURO ***************************************************/
+
+/* Invertir el body: de blanco pasa a negro */
+body.dark-mode {
+    background-color: #1a1a1a; /* Negro muy suave */
+    color: #f0f0f0; /* Texto blanco/claro */
+}
+
+/* Invertir el encabezado: de gris pasa a negro */
+body.dark-mode .encabezado {
+    background-color: black;
+}
+
+/* -------------------------------------- */
+/* 2. ESTILOS DE NAVEGACIÓN Y BOTONES */
+/* -------------------------------------- */
+
+/* Enlaces del menú (Invertir color de texto) */
+body.dark-mode .menu a {
+    color: #f0f0f0; /* Texto blanco en el menú */
+}
+
+/* Hover del Menú (para que el lightblue no sea demasiado brillante) */
+body.dark-mode .menu a:hover {
+    background-color: #334e68; /* Un azul oscuro sutil */
+}
+
+/* Botón TOGGLE-MODE (Invertir texto y fondo) */
+body.dark-mode #toggle-mode {
+    background-color: white; /* El fondo se vuelve blanco */
+    color: black; /* El texto se vuelve negro */
+}
+
+/* Hover del Botón */
+body.dark-mode #toggle-mode:hover {
+    background-color: #cccccc; /* Gris claro al pasar el ratón */
+}
+
+/* -------------------------------------- */
+/* 3. FICHA PERSONAL (Fondo Blanco) */
+/* -------------------------------------- */
+
+/* Invertir la ficha-container: de blanco pasa a gris oscuro */
+body.dark-mode .ficha-container {
+    background-color: #333333; 
+    color: #f0f0f0;
+}
+
+/* -------------------------------------- */
+/* 4. SECCIÓN CONTACTO (Fondo Gris) */
+/* -------------------------------------- */
+
+/* Invertir el fondo de la sección contacto */
+body.dark-mode .seccion-contacto {
+    background-color: #333333; 
+}
+
+/* Fondo de la tarjeta formulario */
+body.dark-mode .formulario-card {
+    background-color: #4A4A4A; /* Mantenemos el gris principal para el card */
+    box-shadow: 0 4px 15px rgba(255, 255, 255, 0.1); /* Sombra blanca sutil */
+}
+
+/* Campos de texto (Inputs) */
+body.dark-mode .formulario-card input[type="text"],
+body.dark-mode .formulario-card input[type="email"],
+body.dark-mode .formulario-card textarea {
+    background-color: #555555; /* Un gris más oscuro para los campos */
+    color: #f0f0f0;
+}
+
+/* Botón ENVIAR */
+body.dark-mode .boton-enviar {
+    background-color: #555; /* Fondo más claro */
+    color: white;
+}
+
+body.dark-mode .boton-enviar:hover {
+    background-color: #777;
+}
+
+@media (max-width: 768px) {
+    .ficha-container {
+        flex-direction: column; /* APILA la imagen y el texto en móvil */
+        padding: 30px 20px;
+        text-align: center; /* Centra el texto cuando está apilado */
+    }
+
+    .ficha-texto, .ficha-imagen {
+        flex-basis: 100%; /* Ocupan todo el ancho disponible */
+        padding-right: 0;
+        margin-bottom: 20px;
+    }
+}

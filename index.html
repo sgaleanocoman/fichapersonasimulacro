@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+    <title>Portfolio</title>
+</head>
+<body>
+    <header class="encabezado">
+        <nav class="menu">
+            <a href="contacto.html">Contacto</a>
+            <a href="contacto.html">Sobre mi</a>
+            <a href="contacto.html">Curriculum</a>
+            <a href="contacto.html">Proyectos</a>
+            <a href="contacto.html">Certificacion</a>
+            <button id="toggle-mode">Modo oscuro</button>
+        </nav>
+    </header>
+
+    <section class="ficha-container">
+        <div class="ficha-texto">
+            <h1>Hola mi nombre es Santiago Galeano</h1>
+            <p>Soy un auditor interno de SOX, con experiencia en controles BP e IT.
+            Abordo riesgos en distintos tipos de procesos y sistemas.</p>       
+        </div>
+        <div class="ficha-imagen">
+            <img src="images/fotoportada.jpeg" alt="Foto con Conejo" class="portada">
+        </div>
+        
+    </section>
+
+    <section class="seccion-contacto">
+        <div class="formulario-card">
+            <h2>Contacto</h2>
+            
+            <form id="formulario-contacto">
+                
+                <label for="input-nombre">Nombre:</label>
+                <input type="text" id="input-nombre" name="nombre">
+                <span id="error-nombre" class="mensaje-error"></span> 
+                <label for="input-email">Email:</label>
+                <input type="email" id="input-email" name="email"> <span id="error-email" class="mensaje-error"></span>
+    
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje"></textarea> <span id="error-mensaje" class="mensaje-error"></span>
+    
+                <button type="submit" class="boton-enviar">Enviar</button>
+            </form>
+        </div>
+        
+        <p id="mensaje-exito" style="color: green; display: none;">¡Consulta enviada con éxito!</p>
+    
+        </section>
+
+    <footer class="pie-pagina">
+        <div class="footer-contenido">
+            <p>sgaleanocoman@uade.edu.ar</p>
+            <p>(+54)11 2387-0197</p>
+        </div>
+    </footer>
+
+    <script src="contacto.js"></script>
+</body>
+</html>
